@@ -3,7 +3,7 @@
 Monitors a Cars.com search URL and posts new listing alerts to a Discord channel.
 
 - Local: `pnpm dev` or `pnpm dry-run`
-- Hosted: Vercel cron every 10 minutes (`*/10 * * * *`)
+- Hosted: Vercel cron daily at noon EST (`0 17 * * *`, UTC-based, Hobby-compatible)
 
 ## Current behavior
 
@@ -78,7 +78,7 @@ pnpm dev
 
 ## Deploy to Vercel
 
-`vercel.json` already schedules `/api/cron` every 10 minutes.
+`vercel.json` schedules `/api/cron` once per day at noon EST (`17:00` UTC) for Vercel Hobby limits.
 
 1. Push this repository to GitHub.
 2. Import the repo in Vercel.
