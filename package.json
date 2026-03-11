@@ -1,0 +1,27 @@
+{
+  "name": "cars-watcher",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Monitor a Cars.com search and send new listings to Discord.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/src/cli.js",
+    "dry-run": "node dist/src/cli.js --dry-run",
+    "check": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@sparticuz/chromium": "^143.0.4",
+    "dotenv": "^16.6.1",
+    "puppeteer-core": "^24.39.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.4.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}
